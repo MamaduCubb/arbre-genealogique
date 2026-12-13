@@ -64,7 +64,7 @@ load.then(D=>{
   else{const k=(kids[id]||[])[0];v=k?Math.max(1,gen(k.id,g)-1):1}return gm[id]=v};
  const dm={};const desc=(id,g=new Set())=>{if(dm[id]!=null)return dm[id];if(g.has(id))return 0;g.add(id);
   return dm[id]=(kids[id]||[]).reduce((s,k)=>s+1+desc(k.id,g),0)};
- const isRoot=p=>!p.parents.length&&!p.conjoint_de&&!D.personnes.some(k=>k.parents[1]===p.id);
+ const isRoot=p=>!p.parents.length&&!p.conjoint_de&&!p.fratrie&&!D.personnes.some(k=>k.parents[1]===p.id);
  const roots=D.personnes.filter(isRoot);
  const maxGen=Math.max(...D.personnes.map(p=>gen(p.id)));
  const cls=p=>'p '+(p.sexe||'');
@@ -86,7 +86,7 @@ load.then(D=>{
   const crumbs=chain.slice(0,-1).map(c=>`<button data-go="${c.id}">${E(c.nom)}</button><span class="sep">›</span>`).join('');
   const ks=kids[id]||[];const groups=[];
   ks.forEach(k=>{const o=k.parents.find(a=>a!==id)||'';let g=groups.find(x=>x.o===o);if(!g)groups.push(g={o,l:[]});g.l.push(k)});
-  const sibs=(p.parents.length?(kids[p.parents[0]]||[]):[]).filter(s=>s.id!==id);
+  const sibs=[...(p.parents.length?(kids[p.parents[0]]||[]):[]),...(p.fratrie?[P[p.fratrie],...D.personnes.filter(x=>x.fratrie===p.fratrie)]:[]),...D.personnes.filter(x=>x.fratrie===id)].filter((s,i,a)=>s.id!==id&&a.indexOf(s)===i);
   const nm=encodeURIComponent(p.nom+' ['+p.id+']');
   view.innerHTML=`<p class="crumbs"><button data-go="">Accueil</button><span class="sep">›</span>${crumbs}<b>${E(p.nom)}</b></p>
   ${up.length?`<div class="up"><div class="lbl">${up.length>1?'Ses parents':(up[0].sexe==='f'?'Sa mère':up[0].sexe==='m'?'Son père':'Son parent')}</div><div class="cards">${up.map(card).join('')}</div><div class="link"></div></div>`:''}
@@ -96,7 +96,7 @@ load.then(D=>{
    <p>${desc(id)?desc(id)+' descendant'+(desc(id)>1?'s':'')+' au total':'Aucun enfant connu pour le moment'}</p>
    <div class="act"><a class="btn" href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}">+ Ajouter un proche</a><a class="btn alt" href="${issue('correction.yml',p.nom+' ['+p.id+']')}">Corriger</a></div></div>
   ${ks.length?`<div class="down"><div class="link"></div></div><div class="down" style="align-items:stretch">${groups.map(g=>`<div class="grp"><div class="lbl">${g.o?'Enfants avec '+E(P[g.o].nom):'Enfants'}</div><div class="cards">${g.l.map(card).join('')}</div></div>`).join('')}</div>`:''}
-  ${sibs.length?`<h2>Frères et sœurs <small style="font-weight:400;color:var(--mut)">(même ${P[p.parents[0]].sexe==='f'?'mère':'parent'})</small></h2><div class="cards">${sibs.map(card).join('')}</div>`:''}`}
+  ${sibs.length?`<h2>Frères et sœurs</h2><div class="cards">${sibs.map(card).join('')}</div>`:''}`}
  function show(){const id=decodeURIComponent(location.hash.slice(1));(P[id]?person(id):home());window.scrollTo(0,0);hide();const cr=document.querySelector('.crumbs');if(cr)cr.scrollLeft=cr.scrollWidth}
  const q=document.getElementById('q'),res=document.getElementById('res');
  function hide(){res.hidden=true;q.value=''}

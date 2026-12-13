@@ -10,6 +10,7 @@ for p in P.values():
     if len(p["parents"]) > 2: err.append(f"plus de 2 parents : {p['id']}")
     for q in p["parents"] + ([p["conjoint_de"]] if p.get("conjoint_de") else []):
         if q not in P: err.append(f"{p['id']} cite un id inconnu : {q}")
+    if p.get("fratrie") and p["fratrie"] not in P: err.append(f"{p['id']} : fratrie inconnue")
     seen, cur = set(), p
     while cur["parents"]:
         if cur["id"] in seen: err.append(f"boucle dans les parents : {p['id']}"); break

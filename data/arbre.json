@@ -230,10 +230,11 @@
    "nom": "Coumba Gueye Seck",
    "sexe": "f",
    "parents": [
-    "katy-sarr"
+    "katy-sarr",
+    "ndiaga-ndao-seck"
    ],
    "fonction": "",
-   "note": "Aussi citée comme fille de Ndiaga Ndao Seck",
+   "note": "",
    "incertain": false
   },
   {
@@ -1833,7 +1834,8 @@
    "parents": [],
    "fonction": "",
    "note": "Sœur de Lambou Diop",
-   "incertain": false
+   "incertain": false,
+   "fratrie": "lambou-diop"
   },
   {
    "id": "diagne-sambi-yabaye",
@@ -2028,7 +2030,7 @@
     "mandoye-ndoye"
    ],
    "fonction": "",
-   "note": "Voir aussi Ndack Samb (famille Ndiram Diop)",
+   "note": "",
    "incertain": false
   },
   {
@@ -2039,7 +2041,7 @@
     "amadou-ndoye"
    ],
    "fonction": "",
-   "note": "Les enfants d'Aita Ndiaye portent les mêmes prénoms",
+   "note": "",
    "incertain": false
   },
   {
@@ -2047,7 +2049,8 @@
    "nom": "Assane Ndoye",
    "sexe": "m",
    "parents": [
-    "ndiaga-sarr-ndoye"
+    "ndiaga-sarr-ndoye",
+    "aita-ndiaye"
    ],
    "fonction": "",
    "note": "",
@@ -2113,7 +2116,8 @@
    "nom": "Rokhaya Ndoye",
    "sexe": "",
    "parents": [
-    "ndiaga-sarr-ndoye"
+    "ndiaga-sarr-ndoye",
+    "aita-ndiaye"
    ],
    "fonction": "",
    "note": "Sakou",
@@ -2124,7 +2128,8 @@
    "nom": "Mbaye Ndoye",
    "sexe": "m",
    "parents": [
-    "ndiaga-sarr-ndoye"
+    "ndiaga-sarr-ndoye",
+    "aita-ndiaye"
    ],
    "fonction": "",
    "note": "",
@@ -2223,7 +2228,8 @@
    "nom": "Ndioro Ndoye",
    "sexe": "",
    "parents": [
-    "amadou-ndoye"
+    "amadou-ndoye",
+    "ndack-samb"
    ],
    "fonction": "",
    "note": "",
@@ -2234,7 +2240,8 @@
    "nom": "Mame Thiaba Ndoye",
    "sexe": "",
    "parents": [
-    "amadou-ndoye"
+    "amadou-ndoye",
+    "ndack-samb"
    ],
    "fonction": "",
    "note": "",
@@ -2245,7 +2252,8 @@
    "nom": "Awa Ndoye",
    "sexe": "",
    "parents": [
-    "amadou-ndoye"
+    "amadou-ndoye",
+    "ndack-samb"
    ],
    "fonction": "",
    "note": "",
@@ -2256,7 +2264,8 @@
    "nom": "Aminata Ndoye",
    "sexe": "",
    "parents": [
-    "amadou-ndoye"
+    "amadou-ndoye",
+    "ndack-samb"
    ],
    "fonction": "",
    "note": "",
@@ -2267,7 +2276,8 @@
    "nom": "Bineta Ndoye",
    "sexe": "",
    "parents": [
-    "amadou-ndoye"
+    "amadou-ndoye",
+    "ndack-samb"
    ],
    "fonction": "",
    "note": "",
@@ -2664,63 +2674,8 @@
     "ndack-samb"
    ],
    "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "ndioro-ndoye-2",
-   "nom": "Ndioro Ndoye",
-   "sexe": "",
-   "parents": [
-    "ndack-samb"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "aminata-ndoye-2",
-   "nom": "Aminata Ndoye",
-   "sexe": "",
-   "parents": [
-    "ndack-samb"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "awa-ndoye-3",
-   "nom": "Awa Ndoye",
-   "sexe": "",
-   "parents": [
-    "ndack-samb"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "mame-thiaba-ndoye-3",
-   "nom": "Mame Thiaba Ndoye",
-   "sexe": "",
-   "parents": [
-    "ndack-samb"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "bineta-ndoye-3",
-   "nom": "Bineta Ndoye",
-   "sexe": "",
-   "parents": [
-    "ndack-samb"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
+   "note": "Peut-être le même que Ndiaga Sarr Ndoye (orthographe différente) : à confirmer",
+   "incertain": true
   },
   {
    "id": "ndianga-ndoye",
@@ -2730,8 +2685,8 @@
     "ndack-samb"
    ],
    "fonction": "",
-   "note": "",
-   "incertain": false
+   "note": "Peut-être le même que Dienga Ndoye (orthographe différente) : à confirmer",
+   "incertain": true
   },
   {
    "id": "yacine-mbaye",
@@ -2769,40 +2724,8 @@
    "nom": "Aita Ndiaye",
    "sexe": "f",
    "parents": [
+    "djibril-ndiaye",
     "bineta-dienga"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "assane-ndoye-3",
-   "nom": "Assane Ndoye",
-   "sexe": "",
-   "parents": [
-    "aita-ndiaye"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "rokhaya-ndoye-4",
-   "nom": "Rokhaya Ndoye",
-   "sexe": "",
-   "parents": [
-    "aita-ndiaye"
-   ],
-   "fonction": "",
-   "note": "Sakou",
-   "incertain": false
-  },
-  {
-   "id": "mbaye-ndoye-2",
-   "nom": "Mbaye Ndoye",
-   "sexe": "",
-   "parents": [
-    "aita-ndiaye"
    ],
    "fonction": "",
    "note": "",
@@ -2824,6 +2747,7 @@
    "nom": "Penda Ndiaye",
    "sexe": "",
    "parents": [
+    "djibril-ndiaye",
     "bineta-dienga"
    ],
    "fonction": "",
@@ -2845,28 +2769,6 @@
    "sexe": "m",
    "parents": [
     "mbory-ndoumbe"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "aita-ndiaye-2",
-   "nom": "Aita Ndiaye",
-   "sexe": "",
-   "parents": [
-    "djibril-ndiaye"
-   ],
-   "fonction": "",
-   "note": "",
-   "incertain": false
-  },
-  {
-   "id": "penda-ndiaye-2",
-   "nom": "Penda Ndiaye",
-   "sexe": "",
-   "parents": [
-    "djibril-ndiaye"
    ],
    "fonction": "",
    "note": "",
@@ -2945,17 +2847,6 @@
    ],
    "fonction": "",
    "note": "",
-   "incertain": false
-  },
-  {
-   "id": "coumba-gueye-seck-2",
-   "nom": "Coumba Gueye Seck",
-   "sexe": "",
-   "parents": [
-    "ndiaga-ndao-seck"
-   ],
-   "fonction": "",
-   "note": "Voir la lignée de Katy Sarr",
    "incertain": false
   },
   {
