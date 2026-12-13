@@ -1,0 +1,2764 @@
+{
+ "meta": {
+  "titre": "Arbre généalogique – famille de l'Imam Abass Thioub",
+  "focus": "mame-abass-thioub",
+  "sources": [
+   "Khétou Béégne – Mbokkak wa Yoff",
+   "Famille Tafsir Birane Thioub"
+  ]
+ },
+ "personnes": [
+  {
+   "id": "lambou-diop",
+   "nom": "Lambou Diop",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "coureu-lambou",
+   "nom": "Coureu Lambou",
+   "sexe": "f",
+   "parents": [
+    "lambou-diop"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "gany-coureu",
+   "nom": "Gany Coureu",
+   "sexe": "f",
+   "parents": [
+    "coureu-lambou"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-fatim-sembene",
+   "nom": "Mame Fatim Sembene",
+   "sexe": "f",
+   "parents": [
+    "gany-coureu"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tabara-ndoye",
+   "nom": "Tabara Ndoye",
+   "sexe": "f",
+   "parents": [
+    "mame-fatim-sembene"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbissine-gueye",
+   "nom": "Mbissine Gueye",
+   "sexe": "f",
+   "parents": [
+    "tabara-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "baye-gagne-diagne",
+   "nom": "Baye Gagne Diagne",
+   "sexe": "",
+   "parents": [
+    "mbissine-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "besse-diagne",
+   "nom": "Besse Diagne",
+   "sexe": "m",
+   "parents": [
+    "mbissine-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mandoye-coumba-ndoye",
+   "nom": "Mandoye Coumba Ndoye",
+   "sexe": "m",
+   "parents": [
+    "besse-diagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "diaraf-elieu-codou-ndoye",
+   "nom": "Diaraf Elieu Codou Ndoye",
+   "sexe": "m",
+   "parents": [
+    "mandoye-coumba-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "astou-ndoye",
+   "nom": "Astou Ndoye",
+   "sexe": "f",
+   "parents": [
+    "diaraf-elieu-codou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "adja-arame-diene",
+   "nom": "Adja Arame Diène",
+   "sexe": "",
+   "parents": [
+    "astou-ndoye"
+   ],
+   "note": "Députée",
+   "incertain": false
+  },
+  {
+   "id": "fatim-diagne",
+   "nom": "Fatim Diagne",
+   "sexe": "f",
+   "parents": [
+    "mbissine-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "khary-drame",
+   "nom": "Khary Drame",
+   "sexe": "",
+   "parents": [
+    "fatim-diagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "oumy-drame",
+   "nom": "Oumy Drame",
+   "sexe": "f",
+   "parents": [
+    "fatim-diagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-sene-mbaye",
+   "nom": "Awa Sene Mbaye",
+   "sexe": "f",
+   "parents": [
+    "oumy-drame"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "irahima-kebe",
+   "nom": "Irahima Kebe",
+   "sexe": "",
+   "parents": [
+    "awa-sene-mbaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "seynabou-kebe",
+   "nom": "Seynabou Kebe",
+   "sexe": "",
+   "parents": [
+    "awa-sene-mbaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "anna-diagne",
+   "nom": "Anna Diagne",
+   "sexe": "",
+   "parents": [
+    "mbissine-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "katy-sarr",
+   "nom": "Katy Sarr",
+   "sexe": "f",
+   "parents": [
+    "tabara-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "coumba-gueye-seck",
+   "nom": "Coumba Gueye Seck",
+   "sexe": "f",
+   "parents": [
+    "katy-sarr"
+   ],
+   "note": "Aussi citée comme fille de Ndiaga Ndao Seck",
+   "incertain": false
+  },
+  {
+   "id": "samba-cisse",
+   "nom": "Samba Cisse",
+   "sexe": "m",
+   "parents": [
+    "coumba-gueye-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ngalla-cisse",
+   "nom": "Ngalla Cisse",
+   "sexe": "m",
+   "parents": [
+    "samba-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "modou-kheury-cisse",
+   "nom": "Modou Kheury Cisse",
+   "sexe": "",
+   "parents": [
+    "ngalla-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aissatou-cisse",
+   "nom": "Aissatou Cisse",
+   "sexe": "",
+   "parents": [
+    "ngalla-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "selle-cisse",
+   "nom": "Selle Cisse",
+   "sexe": "",
+   "parents": [
+    "ngalla-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-coumba-cisse",
+   "nom": "Mame Coumba Cisse",
+   "sexe": "",
+   "parents": [
+    "ngalla-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "thierno-cisse",
+   "nom": "Thierno Cisse",
+   "sexe": "",
+   "parents": [
+    "ngalla-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rahmatoulaye-cisse",
+   "nom": "Rahmatoulaye Cisse",
+   "sexe": "f",
+   "parents": [
+    "samba-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbayame-seck",
+   "nom": "Mbayame Seck",
+   "sexe": "",
+   "parents": [
+    "rahmatoulaye-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-seck",
+   "nom": "Awa Seck",
+   "sexe": "",
+   "parents": [
+    "rahmatoulaye-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "souleymane-seck",
+   "nom": "Souleymane Seck",
+   "sexe": "",
+   "parents": [
+    "rahmatoulaye-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "fatou-seck",
+   "nom": "Fatou Seck",
+   "sexe": "",
+   "parents": [
+    "rahmatoulaye-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "khardiata-ndiaye",
+   "nom": "Khardiata Ndiaye",
+   "sexe": "",
+   "parents": [
+    "rahmatoulaye-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "kheury-diagne-cisse",
+   "nom": "Kheury Diagne Cisse",
+   "sexe": "f",
+   "parents": [
+    "samba-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "cheikh-diouf",
+   "nom": "Cheikh Diouf",
+   "sexe": "",
+   "parents": [
+    "kheury-diagne-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-coumba-cisse-2",
+   "nom": "Mame Coumba Cisse",
+   "sexe": "",
+   "parents": [
+    "kheury-diagne-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-cisse",
+   "nom": "Awa Cisse",
+   "sexe": "",
+   "parents": [
+    "kheury-diagne-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-seyni-cisse",
+   "nom": "Ndeye Seyni Cisse",
+   "sexe": "",
+   "parents": [
+    "kheury-diagne-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdoulaye-cisse",
+   "nom": "Abdoulaye Cisse",
+   "sexe": "",
+   "parents": [
+    "kheury-diagne-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbaye-cisse",
+   "nom": "Mbaye Cisse",
+   "sexe": "",
+   "parents": [
+    "kheury-diagne-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "astou-laye-cisse",
+   "nom": "Astou Laye Cisse",
+   "sexe": "f",
+   "parents": [
+    "samba-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "sokhna-oumt-thiaw-laye",
+   "nom": "Sokhna Oumt Thiaw Laye",
+   "sexe": "",
+   "parents": [
+    "astou-laye-cisse"
+   ],
+   "note": "fille de Seydina Mandione Laye",
+   "incertain": false
+  },
+  {
+   "id": "seydina-issa-laye",
+   "nom": "Seydina Issa Laye",
+   "sexe": "",
+   "parents": [
+    "astou-laye-cisse"
+   ],
+   "note": "fils de Seydina Mandione Laye",
+   "incertain": false
+  },
+  {
+   "id": "alassane-cisse",
+   "nom": "Alassane Cisse",
+   "sexe": "m",
+   "parents": [
+    "samba-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "alia-diagne-cisse",
+   "nom": "Alia Diagne Cisse",
+   "sexe": "",
+   "parents": [
+    "alassane-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rokhaye-cisse",
+   "nom": "Rokhaye Cisse",
+   "sexe": "",
+   "parents": [
+    "alassane-cisse"
+   ],
+   "note": "Mboth Samba",
+   "incertain": false
+  },
+  {
+   "id": "mame-coumba-cisse-3",
+   "nom": "Mame Coumba Cisse",
+   "sexe": "",
+   "parents": [
+    "alassane-cisse"
+   ],
+   "note": "dite Astoulaye Cisse",
+   "incertain": false
+  },
+  {
+   "id": "ibrahima-cisse",
+   "nom": "Ibrahima Cisse",
+   "sexe": "",
+   "parents": [
+    "alassane-cisse"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "thierno-niang",
+   "nom": "Thierno Niang",
+   "sexe": "",
+   "parents": [
+    "coumba-gueye-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ngom-ndao",
+   "nom": "Ngom Ndao",
+   "sexe": "m",
+   "parents": [
+    "katy-sarr"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "moth-ngom",
+   "nom": "Moth Ngom",
+   "sexe": "m",
+   "parents": [
+    "ngom-ndao"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rokhaya-ngom",
+   "nom": "Rokhaya Ngom",
+   "sexe": "f",
+   "parents": [
+    "moth-ngom"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "laty-gueye-ciss",
+   "nom": "Laty Gueye Ciss",
+   "sexe": "",
+   "parents": [
+    "rokhaya-ngom"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "arame-sarr",
+   "nom": "Arame Sarr",
+   "sexe": "f",
+   "parents": [
+    "tabara-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-moune-ndoye",
+   "nom": "Ndeye Mouné Ndoye",
+   "sexe": "f",
+   "parents": [
+    "arame-sarr"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "cogna-ndoye-1",
+   "nom": "Cogna Ndoye (1)",
+   "sexe": "f",
+   "parents": [
+    "ndeye-moune-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aminata-gueye",
+   "nom": "Aminata Gueye",
+   "sexe": "f",
+   "parents": [
+    "cogna-ndoye-1"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "astou-ndoye-2",
+   "nom": "Astou Ndoye",
+   "sexe": "",
+   "parents": [
+    "aminata-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbao-ndoye",
+   "nom": "Mbao Ndoye",
+   "sexe": "",
+   "parents": [
+    "arame-sarr"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mediour-ndoye",
+   "nom": "Médiour Ndoye",
+   "sexe": "m",
+   "parents": [
+    "arame-sarr"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "time-ndoye",
+   "nom": "Time Ndoye",
+   "sexe": "",
+   "parents": [
+    "mediour-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndiagane-ndoye",
+   "nom": "Ndiagane Ndoye",
+   "sexe": "m",
+   "parents": [
+    "arame-sarr"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "cogna-ndoye-2",
+   "nom": "Cogna Ndoye (2)",
+   "sexe": "f",
+   "parents": [
+    "ndiagane-ndoye"
+   ],
+   "note": "Mère citée : Amaissa Gueye",
+   "incertain": false
+  },
+  {
+   "id": "alassane-cisse-2",
+   "nom": "Alassane Cisse",
+   "sexe": "",
+   "parents": [
+    "cogna-ndoye-2"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mor-mandaw-cisse",
+   "nom": "Mor Mandaw Cisse",
+   "sexe": "",
+   "parents": [
+    "cogna-ndoye-2"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbeugou-ndiaye",
+   "nom": "Mbeugou Ndiaye",
+   "sexe": "",
+   "parents": [
+    "cogna-ndoye-2"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-gueye-sarr",
+   "nom": "Awa Gueye Sarr",
+   "sexe": "f",
+   "parents": [
+    "tabara-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-tafsir-birane-thioub",
+   "nom": "Mame Tafsir Birane Thioub",
+   "sexe": "m",
+   "parents": [
+    "awa-gueye-sarr"
+   ],
+   "note": "Fils de Mame Makhtar Thioub",
+   "incertain": false
+  },
+  {
+   "id": "mame-djama-gueye",
+   "nom": "Mame Djama Gueye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-tafsir-birane-thioub"
+  },
+  {
+   "id": "mame-ablaye-thioub",
+   "nom": "Mame Ablaye Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djama-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-yacine-ciss",
+   "nom": "Mame Yacine Ciss",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-ablaye-thioub"
+  },
+  {
+   "id": "yayi-mbaye-thioub",
+   "nom": "Yayi Mbaye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-yacine-ciss"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abass-thioub",
+   "nom": "Abass Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-yacine-ciss"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "modou-khaly-thioub",
+   "nom": "Modou Khaly Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-yacine-ciss"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "amadou-thioub",
+   "nom": "Amadou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-yacine-ciss"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-maty-gueye",
+   "nom": "Mame Maty Gueye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-ablaye-thioub"
+  },
+  {
+   "id": "moussa-thioub",
+   "nom": "Moussa Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-maty-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ngone-ndiaye-thioub",
+   "nom": "Ngoné Ndiaye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-maty-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "khady-thioub",
+   "nom": "Khady Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-maty-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-mbeye-ciss",
+   "nom": "Mame Mbeye Ciss",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-ablaye-thioub"
+  },
+  {
+   "id": "omar-thioub",
+   "nom": "Omar Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ablaye-thioub",
+    "mame-mbeye-ciss"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-mademba-thioub",
+   "nom": "Mame Mademba Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djama-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-aissatou-ndiour",
+   "nom": "Mame Aïssatou Ndiour",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-mademba-thioub"
+  },
+  {
+   "id": "abdoulaye-thioub",
+   "nom": "Abdoulaye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aminata-thioub",
+   "nom": "Aminata Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "fatou-thioub",
+   "nom": "Fatou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "khadidiatou-thioub",
+   "nom": "Khadidiatou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "seynabou-thioub",
+   "nom": "Seynabou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ibra-gueye-thioub",
+   "nom": "Ibra Gueye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "seynabou-thiombane-thioub",
+   "nom": "Seynabou Thiombane Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-aissatou-ndiour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-oumy-samb",
+   "nom": "Mame Oumy Samb",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-mademba-thioub"
+  },
+  {
+   "id": "astou-thioub",
+   "nom": "Astou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-oumy-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "modou-thioub",
+   "nom": "Modou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-oumy-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "modou-khaly-thioub-2",
+   "nom": "Modou Khaly Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-oumy-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-djama-gueye-thioub",
+   "nom": "Ndeye Djama Gueye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-oumy-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-marieme-thioub",
+   "nom": "Ndeye Marieme Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-oumy-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "cheikh-ahmed-tidiane-thioub",
+   "nom": "Cheikh Ahmed Tidiane Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-oumy-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-fatou-faye",
+   "nom": "Mame Fatou Faye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-mademba-thioub"
+  },
+  {
+   "id": "khady-thioub-2",
+   "nom": "Khady Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-fatou-faye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "astou-malick-thioub",
+   "nom": "Astou Malick Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-mademba-thioub",
+    "mame-fatou-faye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-omar-thioub",
+   "nom": "Mame Omar Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djama-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-nakhla-niang",
+   "nom": "Mame Nakhla Niang",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-omar-thioub"
+  },
+  {
+   "id": "amadou-niang-thioub",
+   "nom": "Amadou Niang Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-omar-thioub",
+    "mame-nakhla-niang"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mariama-thioub",
+   "nom": "Mariama Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-omar-thioub",
+    "mame-nakhla-niang"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-ay-samb",
+   "nom": "Mame Ay Samb",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-omar-thioub"
+  },
+  {
+   "id": "astou-thioub-2",
+   "nom": "Astou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-omar-thioub",
+    "mame-ay-samb"
+   ],
+   "note": "Yarakh",
+   "incertain": false
+  },
+  {
+   "id": "amadou-thioub-2",
+   "nom": "Amadou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-omar-thioub",
+    "mame-ay-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-babacar-thioub",
+   "nom": "Mame Babacar Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djama-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-adama-faye",
+   "nom": "Mame Adama Faye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-babacar-thioub"
+  },
+  {
+   "id": "tamsir-thioub",
+   "nom": "Tamsir Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-babacar-thioub",
+    "mame-adama-faye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-marieme-ndiaye",
+   "nom": "Mame Marieme Ndiaye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-babacar-thioub"
+  },
+  {
+   "id": "cheikh-ahmed-tidiane-thioub-2",
+   "nom": "Cheikh Ahmed Tidiane Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-babacar-thioub",
+    "mame-marieme-ndiaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-khady-thioub",
+   "nom": "Mame Khady Thioub",
+   "sexe": "f",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djama-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-youssoupha-diagne",
+   "nom": "Mame Youssoupha Diagne",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-khady-thioub"
+  },
+  {
+   "id": "tafsir-djibril-diagne",
+   "nom": "Tafsir Djibril Diagne",
+   "sexe": "",
+   "parents": [
+    "mame-khady-thioub",
+    "mame-youssoupha-diagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-souleymane-mbaye",
+   "nom": "Mame Souleymane Mbaye",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-khady-thioub"
+  },
+  {
+   "id": "omar-mbaye",
+   "nom": "Omar Mbaye",
+   "sexe": "",
+   "parents": [
+    "mame-khady-thioub",
+    "mame-souleymane-mbaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-fatoumata-thioub",
+   "nom": "Mame Fatoumata Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djama-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-djouma-thioune",
+   "nom": "Mame Djouma Thioune",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-tafsir-birane-thioub"
+  },
+  {
+   "id": "mame-ousmane-thioub",
+   "nom": "Mame Ousmane Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djouma-thioune"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-rokhaya-ndoye",
+   "nom": "Mame Rokhaya Ndoye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-ousmane-thioub"
+  },
+  {
+   "id": "modou-thioub-2",
+   "nom": "Modou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ousmane-thioub",
+    "mame-rokhaya-ndoye"
+   ],
+   "note": "Dakar",
+   "incertain": false
+  },
+  {
+   "id": "fatou-thioub-2",
+   "nom": "Fatou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ousmane-thioub",
+    "mame-rokhaya-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdoulaye-thioub-2",
+   "nom": "Abdoulaye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-ousmane-thioub",
+    "mame-rokhaya-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-asta-thioub",
+   "nom": "Mame Asta Thioub",
+   "sexe": "f",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-djouma-thioune"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "serigne-fam-ndoye",
+   "nom": "Sérigne Fam Ndoye",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-asta-thioub"
+  },
+  {
+   "id": "oumy-ndoye",
+   "nom": "Oumy Ndoye",
+   "sexe": "",
+   "parents": [
+    "mame-asta-thioub",
+    "serigne-fam-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "anta-ndoye",
+   "nom": "Anta Ndoye",
+   "sexe": "",
+   "parents": [
+    "mame-asta-thioub",
+    "serigne-fam-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "el-hadji-ndoye",
+   "nom": "El Hadji Ndoye",
+   "sexe": "",
+   "parents": [
+    "mame-asta-thioub",
+    "serigne-fam-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rokhaya-ndoye",
+   "nom": "Rokhaya Ndoye",
+   "sexe": "",
+   "parents": [
+    "mame-asta-thioub",
+    "serigne-fam-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbaye-ndiaye-ndoye",
+   "nom": "Mbaye Ndiaye Ndoye",
+   "sexe": "",
+   "parents": [
+    "mame-asta-thioub",
+    "serigne-fam-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-arame-ciss",
+   "nom": "Mame Arame Ciss",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-tafsir-birane-thioub"
+  },
+  {
+   "id": "mame-abass-thioub",
+   "nom": "Mame Abass Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-arame-ciss"
+   ],
+   "note": "Imam à Bargny · fils d'Arame Ciss",
+   "incertain": false
+  },
+  {
+   "id": "mame-lena-kebe",
+   "nom": "Mame Léna Kebe",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-abass-thioub"
+  },
+  {
+   "id": "modou-thioub-3",
+   "nom": "Modou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-lena-kebe"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdourahmane-thioub",
+   "nom": "Abdourahmane Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-lena-kebe"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "omar-thioub-2",
+   "nom": "Omar Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-lena-kebe"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "serigne-babacar-thioub",
+   "nom": "Serigne Babacar Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-lena-kebe"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-ay-diouf",
+   "nom": "Mame Ay Diouf",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-abass-thioub"
+  },
+  {
+   "id": "fatou-sembene-thioub",
+   "nom": "Fatou Sembene Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-ay-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "baye-malick-thioub",
+   "nom": "Baye Malick Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-ay-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ya-daba-thioub",
+   "nom": "Ya Daba Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-ay-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aminatou-thioub",
+   "nom": "Aminatou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-ay-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-birane-thioub",
+   "nom": "Mame Birane Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-ay-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "serigne-momar-thioub",
+   "nom": "Serigne Momar Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-abass-thioub",
+    "mame-ay-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-moth-thioub",
+   "nom": "Mame Moth Thioub",
+   "sexe": "m",
+   "parents": [
+    "mame-tafsir-birane-thioub",
+    "mame-arame-ciss"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-maimouna-diouf",
+   "nom": "Mame Maïmouna Diouf",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-moth-thioub"
+  },
+  {
+   "id": "asta-thioub",
+   "nom": "Asta Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-maimouna-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdoulaye-thioub-3",
+   "nom": "Abdoulaye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-maimouna-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "walimata-thioub",
+   "nom": "Walimata Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-maimouna-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "khadidiatou-thioub-2",
+   "nom": "Khadidiatou Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-maimouna-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "alioune-thioub",
+   "nom": "Alioune Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-maimouna-diouf"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "fatoumata-thioub",
+   "nom": "Fatoumata Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-maimouna-diouf"
+   ],
+   "note": "Yayi Santi",
+   "incertain": false
+  },
+  {
+   "id": "mame-awa-cheikh-pouye",
+   "nom": "Mame Awa Cheikh Pouye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false,
+   "conjoint_de": "mame-moth-thioub"
+  },
+  {
+   "id": "pape-birane-thioub",
+   "nom": "Pape Birane Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-awa-cheikh-pouye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mariama-thioub-2",
+   "nom": "Mariama Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-awa-cheikh-pouye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-coumba-thioub",
+   "nom": "Ndeye Coumba Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-awa-cheikh-pouye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "baye-ass-thioub",
+   "nom": "Baye Ass Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-awa-cheikh-pouye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "astou-ndoye-thioub",
+   "nom": "Astou Ndoye Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-awa-cheikh-pouye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "baye-omar-thioub",
+   "nom": "Baye Omar Thioub",
+   "sexe": "",
+   "parents": [
+    "mame-moth-thioub",
+    "mame-awa-cheikh-pouye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "yabaye-diop",
+   "nom": "Yabaye Diop",
+   "sexe": "f",
+   "parents": [],
+   "note": "Sœur de Lambou Diop",
+   "incertain": false
+  },
+  {
+   "id": "diagne-sambi-yabaye",
+   "nom": "Diagne Sambi Yabaye",
+   "sexe": "f",
+   "parents": [
+    "yabaye-diop"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "thioumbe-ndour",
+   "nom": "Thioumbé Ndour",
+   "sexe": "f",
+   "parents": [
+    "diagne-sambi-yabaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "diass-diagne",
+   "nom": "Diass Diagne",
+   "sexe": "f",
+   "parents": [
+    "thioumbe-ndour"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "sapou-cagne",
+   "nom": "Sapou Cagne",
+   "sexe": "f",
+   "parents": [
+    "diass-diagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbao-sapou-ndoye",
+   "nom": "Mbao Sapou Ndoye",
+   "sexe": "f",
+   "parents": [
+    "sapou-cagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "soce-ndiaye",
+   "nom": "Socé Ndiaye",
+   "sexe": "f",
+   "parents": [
+    "mbao-sapou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ousmane-soce-diop",
+   "nom": "Ousmane Socé Diop",
+   "sexe": "",
+   "parents": [
+    "soce-ndiaye"
+   ],
+   "note": "Ancien maire de Rufisque",
+   "incertain": false
+  },
+  {
+   "id": "omar-sapou-ndoye",
+   "nom": "Omar Sapou Ndoye",
+   "sexe": "m",
+   "parents": [
+    "sapou-cagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "guirane-ndoye",
+   "nom": "Guirane Ndoye",
+   "sexe": "m",
+   "parents": [
+    "omar-sapou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "daouda-ndoye",
+   "nom": "Daouda Ndoye",
+   "sexe": "",
+   "parents": [
+    "guirane-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ngirane-sapou-ndoye",
+   "nom": "Ngirane Sapou Ndoye",
+   "sexe": "",
+   "parents": [
+    "sapou-cagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-sapou-dom-ndoye",
+   "nom": "Ndéye Sapou Dom Ndoye",
+   "sexe": "",
+   "parents": [
+    "sapou-cagne"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "daou-ware-ndoye",
+   "nom": "Daou Ware Ndoye",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tabara-ndoye-2",
+   "nom": "Tabara Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ware-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-coumba-ndoye",
+   "nom": "Mame Coumba Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ware-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "daour-ndaw-ndoye",
+   "nom": "Daour Ndaw Ndoye",
+   "sexe": "m",
+   "parents": [
+    "daou-ware-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mandoye-ndoye",
+   "nom": "Mandoye Ndoye",
+   "sexe": "m",
+   "parents": [
+    "daour-ndaw-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "amadou-ndoye",
+   "nom": "Amadou Ndoye",
+   "sexe": "m",
+   "parents": [
+    "mandoye-ndoye"
+   ],
+   "note": "Voir aussi Ndack Samb (famille Ndiram Diop)",
+   "incertain": false
+  },
+  {
+   "id": "ndiaga-sarr-ndoye",
+   "nom": "Ndiaga Sarr Ndoye",
+   "sexe": "m",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "Les enfants d'Aita Ndiaye portent les mêmes prénoms",
+   "incertain": false
+  },
+  {
+   "id": "assane-ndoye",
+   "nom": "Assane Ndoye",
+   "sexe": "m",
+   "parents": [
+    "ndiaga-sarr-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndiaga-ndoye",
+   "nom": "Ndiaga Ndoye",
+   "sexe": "",
+   "parents": [
+    "assane-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "saliou-ndoye",
+   "nom": "Saliou Ndoye",
+   "sexe": "",
+   "parents": [
+    "assane-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tabara-ndoye-2-2",
+   "nom": "Tabara Ndoye (2)",
+   "sexe": "",
+   "parents": [
+    "assane-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "auath-diouf-ndoye",
+   "nom": "Aùath Diouf Ndoye",
+   "sexe": "",
+   "parents": [
+    "assane-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rokhaya-ndoye-2",
+   "nom": "Rokhaya Ndoye (2)",
+   "sexe": "",
+   "parents": [
+    "assane-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rokhaya-ndoye-3",
+   "nom": "Rokhaya Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndiaga-sarr-ndoye"
+   ],
+   "note": "Sakou",
+   "incertain": false
+  },
+  {
+   "id": "mbaye-ndoye",
+   "nom": "Mbaye Ndoye",
+   "sexe": "m",
+   "parents": [
+    "ndiaga-sarr-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "omar-ndoye",
+   "nom": "Omar Ndoye",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "assane-ndoye-2",
+   "nom": "Assane Ndoye (2)",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "souleymane-ndoye",
+   "nom": "Souleymane Ndoye",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-ndoye-2",
+   "nom": "Awa Ndoye (2)",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mamadou-ndoye",
+   "nom": "Mamadou Ndoye",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndeye-aita-ndoye",
+   "nom": "Ndeye Aita Ndoye",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-thiaba-ndoye-2",
+   "nom": "Mame Thiaba Ndoye (2)",
+   "sexe": "",
+   "parents": [
+    "mbaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tabara-ndoye-3",
+   "nom": "Tabara Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndiaga-sarr-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndioro-ndoye",
+   "nom": "Ndioro Ndoye",
+   "sexe": "",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-thiaba-ndoye",
+   "nom": "Mame Thiaba Ndoye",
+   "sexe": "",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-ndoye",
+   "nom": "Awa Ndoye",
+   "sexe": "",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aminata-ndoye",
+   "nom": "Aminata Ndoye",
+   "sexe": "",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "bineta-ndoye",
+   "nom": "Bineta Ndoye",
+   "sexe": "",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "dienga-ndoye",
+   "nom": "Dienga Ndoye",
+   "sexe": "",
+   "parents": [
+    "amadou-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "thianar-ndoye",
+   "nom": "Thianar Ndoye",
+   "sexe": "m",
+   "parents": [
+    "daou-ware-ndoye"
+   ],
+   "note": "Rattachement à Daou Ware déduit du prénom",
+   "incertain": true
+  },
+  {
+   "id": "elieu-ndoye-thianar",
+   "nom": "Elieu Ndoye Thianar",
+   "sexe": "m",
+   "parents": [
+    "thianar-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "daou-ndao-ndoye",
+   "nom": "Daou Ndao Ndoye",
+   "sexe": "m",
+   "parents": [
+    "elieu-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "el-hadji-mamadou-ndoye",
+   "nom": "El Hadji Mamadou Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ndao-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "el-hadj-ndiaga-ndoye",
+   "nom": "El Hadj Ndiaga Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ndao-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdou-ndoye",
+   "nom": "Abdou Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ndao-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "el-hadj-doune-pathe-ndoye",
+   "nom": "El Hadj Doune Pathé Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ndao-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "gounour-ndoye",
+   "nom": "Gounour Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ndao-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "maguette-ndoye",
+   "nom": "Maguette Ndoye",
+   "sexe": "",
+   "parents": [
+    "daou-ndao-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "bineta-sall-ndoye",
+   "nom": "Bineta Sall Ndoye",
+   "sexe": "f",
+   "parents": [
+    "elieu-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tafsir-mboye-gueye",
+   "nom": "Tafsir Mboye Gueye",
+   "sexe": "m",
+   "parents": [
+    "bineta-sall-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "el-hadj-gueye",
+   "nom": "El Hadj Gueye",
+   "sexe": "",
+   "parents": [
+    "tafsir-mboye-gueye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdou-ndoye-thianar",
+   "nom": "Abdou Ndoye Thianar",
+   "sexe": "m",
+   "parents": [
+    "thianar-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "omar-ndoye-2",
+   "nom": "Omar Ndoye",
+   "sexe": "m",
+   "parents": [
+    "abdou-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ngone-ndoye",
+   "nom": "Ngoné Ndoye",
+   "sexe": "f",
+   "parents": [
+    "omar-ndoye-2"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "el-hadj-gueye-2",
+   "nom": "El Hadj Gueye",
+   "sexe": "",
+   "parents": [
+    "ngone-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "doune-pathe-ndoye",
+   "nom": "Doune Pathé Ndoye",
+   "sexe": "m",
+   "parents": [
+    "abdou-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdoulaye-djioth-ndoye",
+   "nom": "Abdoulaye Djioth Ndoye",
+   "sexe": "m",
+   "parents": [
+    "doune-pathe-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "colonel-ousmane-ndoye",
+   "nom": "Colonel Ousmane Ndoye",
+   "sexe": "",
+   "parents": [
+    "abdoulaye-djioth-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-bineta-ndoye",
+   "nom": "Mame Bineta Ndoye",
+   "sexe": "",
+   "parents": [
+    "abdoulaye-djioth-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbakhar-ndoye",
+   "nom": "Mbakhar Ndoye",
+   "sexe": "m",
+   "parents": [
+    "abdou-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mamadou-fatoumata-ndoye",
+   "nom": "Mamadou Fatoumata Ndoye",
+   "sexe": "m",
+   "parents": [
+    "mbakhar-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "diogal-ndoye",
+   "nom": "Diogal Ndoye",
+   "sexe": "",
+   "parents": [
+    "mamadou-fatoumata-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "daouda-ndoye-2",
+   "nom": "Daouda Ndoye",
+   "sexe": "",
+   "parents": [
+    "mamadou-fatoumata-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "sawlou-ndoye",
+   "nom": "Sawlou Ndoye",
+   "sexe": "",
+   "parents": [
+    "mamadou-fatoumata-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tabara-ndoye-thianar",
+   "nom": "Tabara Ndoye Thianar",
+   "sexe": "f",
+   "parents": [
+    "abdou-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "bineta-ndoye-2",
+   "nom": "Bineta Ndoye",
+   "sexe": "f",
+   "parents": [
+    "tabara-ndoye-thianar"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "thiaba-nganga-ndoye",
+   "nom": "Thiaba Nganga Ndoye",
+   "sexe": "f",
+   "parents": [
+    "bineta-ndoye-2"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "dial-mbaye-samb",
+   "nom": "Dial Mbaye Samb",
+   "sexe": "f",
+   "parents": [
+    "thiaba-nganga-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "papa-samba",
+   "nom": "Papa Samba",
+   "sexe": "",
+   "parents": [
+    "dial-mbaye-samb"
+   ],
+   "note": "Imam de la Grande Mosquée",
+   "incertain": false
+  },
+  {
+   "id": "aita-ndoye-thianar",
+   "nom": "Aita Ndoye Thianar",
+   "sexe": "",
+   "parents": [
+    "thianar-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndiram-diop",
+   "nom": "Ndiram Diop",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "thiaba-yene",
+   "nom": "Thiaba Yene",
+   "sexe": "f",
+   "parents": [
+    "ndiram-diop"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndack-samb",
+   "nom": "Ndack Samb",
+   "sexe": "f",
+   "parents": [
+    "thiaba-yene"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndiaga-ndoye-2",
+   "nom": "Ndiaga Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndioro-ndoye-2",
+   "nom": "Ndioro Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aminata-ndoye-2",
+   "nom": "Aminata Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "awa-ndoye-3",
+   "nom": "Awa Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mame-thiaba-ndoye-3",
+   "nom": "Mame Thiaba Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "bineta-ndoye-3",
+   "nom": "Bineta Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndianga-ndoye",
+   "nom": "Ndianga Ndoye",
+   "sexe": "",
+   "parents": [
+    "ndack-samb"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "yacine-mbaye",
+   "nom": "Yacine Mbaye",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "bineta-dienga",
+   "nom": "Bineta Dienga",
+   "sexe": "f",
+   "parents": [
+    "yacine-mbaye"
+   ],
+   "note": "Sœur : Sangué Dieng",
+   "incertain": false
+  },
+  {
+   "id": "momat-gueye",
+   "nom": "Momat Gueye",
+   "sexe": "",
+   "parents": [
+    "bineta-dienga"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aita-ndiaye",
+   "nom": "Aita Ndiaye",
+   "sexe": "f",
+   "parents": [
+    "bineta-dienga"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "assane-ndoye-3",
+   "nom": "Assane Ndoye",
+   "sexe": "",
+   "parents": [
+    "aita-ndiaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "rokhaya-ndoye-4",
+   "nom": "Rokhaya Ndoye",
+   "sexe": "",
+   "parents": [
+    "aita-ndiaye"
+   ],
+   "note": "Sakou",
+   "incertain": false
+  },
+  {
+   "id": "mbaye-ndoye-2",
+   "nom": "Mbaye Ndoye",
+   "sexe": "",
+   "parents": [
+    "aita-ndiaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "lassy-sembene",
+   "nom": "Lassy Sembene",
+   "sexe": "",
+   "parents": [
+    "aita-ndiaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "penda-ndiaye",
+   "nom": "Penda Ndiaye",
+   "sexe": "",
+   "parents": [
+    "bineta-dienga"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "mbory-ndoumbe",
+   "nom": "Mbory Ndoumbe",
+   "sexe": "f",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "djibril-ndiaye",
+   "nom": "Djibril Ndiaye",
+   "sexe": "m",
+   "parents": [
+    "mbory-ndoumbe"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aita-ndiaye-2",
+   "nom": "Aita Ndiaye",
+   "sexe": "",
+   "parents": [
+    "djibril-ndiaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "penda-ndiaye-2",
+   "nom": "Penda Ndiaye",
+   "sexe": "",
+   "parents": [
+    "djibril-ndiaye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "ndiaga-ndao-seck",
+   "nom": "Ndiaga Ndao Seck",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tabara-seck",
+   "nom": "Tabara Seck",
+   "sexe": "f",
+   "parents": [
+    "ndiaga-ndao-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "tafsir-ibrahima-mbengue",
+   "nom": "Tafsir Ibrahima Mbengue",
+   "sexe": "",
+   "parents": [
+    "tabara-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "daouda-mbengue",
+   "nom": "Daouda Mbengue",
+   "sexe": "",
+   "parents": [
+    "tabara-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "diabelle-mbengue",
+   "nom": "Diabelle Mbengue",
+   "sexe": "",
+   "parents": [
+    "tabara-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "aminata-mbengue",
+   "nom": "Aminata Mbengue",
+   "sexe": "",
+   "parents": [
+    "tabara-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "fatou-mbengue",
+   "nom": "Fatou Mbengue",
+   "sexe": "",
+   "parents": [
+    "tabara-seck"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "coumba-gueye-seck-2",
+   "nom": "Coumba Gueye Seck",
+   "sexe": "",
+   "parents": [
+    "ndiaga-ndao-seck"
+   ],
+   "note": "Voir la lignée de Katy Sarr",
+   "incertain": false
+  },
+  {
+   "id": "banda-ndoye",
+   "nom": "Banda Ndoye",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "marieu-yaye-ndoye",
+   "nom": "Marieu Yaye Ndoye",
+   "sexe": "f",
+   "parents": [
+    "banda-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "fatoumata-ndoye",
+   "nom": "Fatoumata Ndoye",
+   "sexe": "f",
+   "parents": [
+    "marieu-yaye-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "marieme-diop-makhtar",
+   "nom": "Mariéme Diop Makhtar",
+   "sexe": "f",
+   "parents": [
+    "fatoumata-ndoye"
+   ],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "bassirou-diagne",
+   "nom": "Bassirou Diagne",
+   "sexe": "",
+   "parents": [
+    "marieme-diop-makhtar"
+   ],
+   "note": "Grand Serigne de Dakar",
+   "incertain": false
+  },
+  {
+   "id": "doudou-mousse-diop",
+   "nom": "Doudou Mousse Diop",
+   "sexe": "m",
+   "parents": [],
+   "note": "",
+   "incertain": false
+  },
+  {
+   "id": "abdoulaye-mactar-diop",
+   "nom": "Abdoulaye Mactar Diop",
+   "sexe": "",
+   "parents": [
+    "doudou-mousse-diop"
+   ],
+   "note": "« Actuel » Grand Serigne de Dakar, selon le document",
+   "incertain": false
+  }
+ ]
+}

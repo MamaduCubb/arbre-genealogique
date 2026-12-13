@@ -1,0 +1,14 @@
+name: Créer les étiquettes
+on:
+  workflow_dispatch:
+  push: {paths: [".github/workflows/labels.yml"]}
+permissions: {issues: write}
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: |
+          gh label create ajout -c 0E8A16 -d "Proposition d'ajout" || true
+          gh label create correction -c D93F0B -d "Proposition de correction" || true
+          gh label create valider -c 5319E7 -d "Le responsable valide : l'ajout est appliqué automatiquement" || true

@@ -1,0 +1,48 @@
+name: Ajouter une personne
+description: Ajouter un enfant, un conjoint ou un parent à quelqu'un qui est déjà dans l'arbre.
+title: "Ajout : "
+labels: ["ajout"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de compléter l'arbre. Indiquez **uniquement des noms** : pas de téléphone, d'adresse ni de date de naissance pour les personnes vivantes.
+  - type: input
+    id: cible
+    attributes:
+      label: Personne déjà dans l'arbre
+      description: Son nom tel qu'il apparaît sur le site (le bouton « + » du site remplit cette case pour vous).
+    validations: {required: true}
+  - type: dropdown
+    id: type
+    attributes:
+      label: La nouvelle personne est
+      options: ["Un enfant de cette personne", "Un conjoint ou une conjointe de cette personne", "Un parent de cette personne"]
+    validations: {required: true}
+  - type: input
+    id: nom
+    attributes:
+      label: Nom complet de la nouvelle personne
+    validations: {required: true}
+  - type: dropdown
+    id: sexe
+    attributes:
+      label: Sexe
+      options: ["Homme", "Femme", "Je ne sais pas"]
+    validations: {required: true}
+  - type: input
+    id: autre
+    attributes:
+      label: Autre parent ou conjoint(e) (facultatif)
+      description: Si c'est un enfant, nom de son autre parent déjà dans l'arbre.
+  - type: textarea
+    id: remarques
+    attributes:
+      label: Remarques (facultatif)
+      description: Village, surnom, « décédé », source de l'information…
+  - type: input
+    id: qui
+    attributes:
+      label: Votre nom et votre lien de parenté
+      description: Par exemple « Fatou Thioub, petite-fille de Mame Abass ».
+    validations: {required: true}

@@ -1,0 +1,29 @@
+name: Appliquer une proposition validée
+on:
+  issues: {types: [labeled]}
+permissions: {contents: write, issues: write}
+concurrency: arbre
+jobs:
+  appliquer:
+    if: github.event.label.name == 'valider' && contains(github.event.issue.labels.*.name, 'ajout')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      ISSUE_BODY: ${{ github.event.issue.body }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: run
+        run: python3 scripts/apply_issue.py > sortie.txt 2>&1 && python3 scripts/check.py >> sortie.txt 2>&1
+      - name: Enregistrer
+        run: |
+          git config user.name "arbre-bot"; git config user.email "arbre-bot@users.noreply.github.com"
+          git add data/arbre.json
+          git commit -m "Ajout : $(cat resultat.txt) (#$ISSUE_NUMBER)"
+          git push
+          gh issue comment "$ISSUE_NUMBER" --body "Ajouté à l'arbre : $(cat resultat.txt). Le site se met à jour dans quelques minutes. Merci !"
+          gh issue close "$ISSUE_NUMBER" --reason completed
+      - if: failure()
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "Impossible d'appliquer automatiquement : $(tail -n 3 sortie.txt). Le responsable va le traiter à la main."

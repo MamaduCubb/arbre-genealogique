@@ -1,0 +1,21 @@
+name: Corriger une erreur
+description: Un nom mal écrit, un mauvais parent, un doublon…
+title: "Correction : "
+labels: ["correction"]
+body:
+  - type: input
+    id: cible
+    attributes:
+      label: Personne concernée
+    validations: {required: true}
+  - type: textarea
+    id: erreur
+    attributes:
+      label: Que faut-il corriger ?
+      description: Dites ce qui est faux et ce qui est juste.
+    validations: {required: true}
+  - type: input
+    id: qui
+    attributes:
+      label: Votre nom et votre lien de parenté
+    validations: {required: true}
