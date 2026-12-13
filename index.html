@@ -5,6 +5,16 @@
 <style>
 :root{--bg:#f6f1e7;--card:#fffdf8;--ink:#24211c;--mut:#6b6355;--line:#d8cdb8;--acc:#9a4a1c;--acc2:#1f5c4d;--hi:#fbe9cf}
 @media (prefers-color-scheme:dark){:root{--bg:#161512;--card:#201e1a;--ink:#ece7dc;--mut:#a59d8f;--line:#403b31;--acc:#e59a63;--acc2:#7cc5ae;--hi:#3a2c19}}
+.top{position:sticky;top:0;z-index:6;background:var(--bg);padding:8px 0;display:flex;gap:8px;align-items:center}
+.top .search{flex:1;margin:0}.ic{flex:0 0 auto;height:46px;min-width:46px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:600;cursor:pointer}
+html.big body{font-size:20px}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:14px;background:#1f9d55;color:#fff;font-weight:700;text-decoration:none;font-size:1rem;margin-top:12px}
+.wa.err{background:none;color:var(--acc);border:1.5px solid var(--acc);font-weight:600}
+.gh{display:block;text-align:center;font-size:.8rem;color:var(--mut);margin-top:10px}
+.help{display:grid;gap:8px;margin:14px 0}
+.help div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.help b{flex:0 0 34px;height:34px;border-radius:50%;background:var(--acc);color:var(--bg);display:grid;place-items:center}
+.p{min-height:76px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 system-ui,sans-serif}
 main{max-width:780px;margin:auto;padding:16px 14px 70px}
@@ -42,15 +52,15 @@ button,input{font:inherit;color:inherit}
 .empty{color:var(--mut);text-align:center;padding:10px}
 .home .p{min-height:84px}
 </style></head><body><main>
-<div id="top"></div>
-<div class="search"><input id="q" type="search" placeholder="Chercher un nom…" aria-label="Chercher un nom" autocomplete="off"><div id="res" hidden></div></div>
+<div class="top"><button class="ic" id="home" aria-label="Accueil">⌂</button><div class="search"><input id="q" type="search" placeholder="🔍 Chercher un nom…" aria-label="Chercher un nom" autocomplete="off"><div id="res" hidden></div></div><button class="ic" id="big" aria-label="Agrandir le texte">A+</button></div>
 <div id="view"></div>
-<div class="legend"><span><i style="background:#3b7ea1"></i>Homme</span><span><i style="background:#b4577f"></i>Femme</span><span>Touchez un nom pour voir sa famille</span></div>
+<div class="legend"><span><i style="background:#3b7ea1"></i>Homme</span><span><i style="background:#b4577f"></i>Femme</span><span>A+ : agrandir le texte</span></div>
 </main><script>
 const REPO=(()=>{const h=location.hostname;if(h.endsWith('.github.io'))return h.split('.')[0]+'/'+(location.pathname.split('/')[1]||'');return 'MamaduCubb/arbre-genealogique'})();
 const issue=(t,c)=>`https://github.com/${REPO}/issues/new?template=${t}`+(c?`&cible=${encodeURIComponent(c)}`:'');
 const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const WA=(num,t)=>(num?`https://wa.me/${num.replace(/[^0-9]/g,'')}`:'https://wa.me/')+'?text='+encodeURIComponent(t);
 const load=window.ARBRE?Promise.resolve(window.ARBRE):fetch('data/arbre.json').then(r=>r.json());
 load.then(D=>{
  const P={},kids={};D.personnes.forEach(p=>{P[p.id]=p});
@@ -70,12 +80,16 @@ load.then(D=>{
  const cls=p=>'p '+(p.sexe||'');
  const card=p=>{const n=(kids[p.id]||[]).length;
   return `<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}<small>${n?n+(n>1?' enfants':' enfant')+' ›':'aucun enfant connu'}</small></button>`};
+ const num=D.meta.whatsapp||'';
+ const desc1=p=>{const a=p.parents.map(x=>P[x].nom);return a.length?' (enfant de '+a.join(' et ')+')':''};
  const view=document.getElementById('view');
  function home(){
-  view.innerHTML=`<div class="home"><h1>${E(D.meta.titre)}</h1><p class="sub">${D.personnes.length} personnes · ${maxGen} générations · d'après « ${D.meta.sources.map(E).join(' » et « ')} »</p>
-  <div class="act" style="justify-content:flex-start"><a class="btn" href="${issue('ajout-personne.yml')}">+ Ajouter une personne</a><a class="btn alt" href="${issue('correction.yml')}">Signaler une erreur</a></div>
-  <h2>Pour commencer : les premiers ancêtres</h2><p class="sub">Choisissez une famille, puis descendez de génération en génération.</p>
-  <div class="cards">${roots.map(p=>`<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}<small>${desc(p.id)} descendant${desc(p.id)>1?'s':''} ›</small></button>`).join('')}</div></div>`}
+  view.innerHTML=`<div class="home"><h1>${E(D.meta.titre)}</h1><p class="sub">${D.personnes.length} personnes · ${maxGen} générations</p>
+  <div class="help"><div><b>1</b>Cherchez un nom en haut, ou touchez une famille ci-dessous.</div><div><b>2</b>Touchez un nom pour voir ses parents, son conjoint et ses enfants.</div><div><b>3</b>Il manque quelqu'un ? Touchez le bouton vert pour l'envoyer par WhatsApp.</div></div>
+  <h2>Les premiers ancêtres</h2>
+  <div class="cards">${roots.map(p=>`<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}<small>${desc(p.id)} descendant${desc(p.id)>1?'s':''} ›</small></button>`).join('')}</div>
+  <a class="wa" target="_blank" rel="noopener" href="${WA(num,"Bonjour, pour l'arbre généalogique familial, je voudrais ajouter :\n- Nom :\n- Son père ou sa mère :\n- Remarques :")}">💬 Envoyer une information par WhatsApp</a>
+  <p class="sub" style="margin-top:14px">Sources : « ${D.meta.sources.map(E).join(' » et « ')} »</p></div>`}
  function person(id){
   const p=P[id];const up=p.parents.map(a=>P[a]);
   const sp=[...new Set(spouseOf[id]||[])].map(a=>P[a]);
@@ -94,7 +108,9 @@ load.then(D=>{
    ${p.note?`<p>${E(p.note)}</p>`:''}${p.incertain?'<p>⚠ Information à confirmer avec les anciens</p>':''}
    ${sp.length?`<p>${p.sexe==='f'?'Mariée':'Marié'} avec : ${sp.map(s=>`<a href="#${s.id}" style="color:var(--acc2)">${E(s.nom)}</a>`).join(', ')}</p>`:''}
    <p>${desc(id)?desc(id)+' descendant'+(desc(id)>1?'s':'')+' au total':'Aucun enfant connu pour le moment'}</p>
-   <div class="act"><a class="btn" href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}">+ Ajouter un proche</a><a class="btn alt" href="${issue('correction.yml',p.nom+' ['+p.id+']')}">Corriger</a></div></div>
+   <a class="wa" target="_blank" rel="noopener" href="${WA(num,`Bonjour, pour l'arbre généalogique, concernant ${p.nom}${desc1(p)}, je voudrais ajouter :\n- Nom :\n- Lien (enfant, épouse/époux, père, mère) :\n- Remarques :`)}">💬 Ajouter un proche par WhatsApp</a>
+   <a class="wa err" target="_blank" rel="noopener" href="${WA(num,`Bonjour, il y a une erreur dans l'arbre concernant ${p.nom}${desc1(p)} :\n`)}">✎ Signaler une erreur</a>
+   <a class="gh" href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}">Vous avez un compte GitHub ? Proposez directement ici</a></div>
   ${ks.length?`<div class="down"><div class="link"></div></div><div class="down" style="align-items:stretch">${groups.map(g=>`<div class="grp"><div class="lbl">${g.o?'Enfants avec '+E(P[g.o].nom):'Enfants'}</div><div class="cards">${g.l.map(card).join('')}</div></div>`).join('')}</div>`:''}
   ${sibs.length?`<h2>Frères et sœurs</h2><div class="cards">${sibs.map(card).join('')}</div>`:''}`}
  function show(){const id=decodeURIComponent(location.hash.slice(1));(P[id]?person(id):home());window.scrollTo(0,0);hide();const cr=document.querySelector('.crumbs');if(cr)cr.scrollLeft=cr.scrollWidth}
@@ -105,6 +121,9 @@ load.then(D=>{
   res.innerHTML=h.map(p=>{const par=p.parents[0]?P[p.parents[0]].nom:(p.conjoint_de?'conjoint(e) de '+P[p.conjoint_de].nom:'');return `<button data-go="${p.id}">${E(p.nom)}<small>génération ${gen(p.id)}${par?' · enfant de '+E(par.replace(/^conjoint\(e\) de /,'')):''}${p.fonction?' · '+E(p.fonction):''}</small></button>`}).join('')||'<div class="empty">Aucun nom trouvé</div>';res.hidden=false});
  document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){location.hash=b.dataset.go;if(!b.dataset.go)history.replaceState(null,'',location.pathname+location.search);show();return}
   if(!e.target.closest('.search'))res.hidden=true});
+ document.getElementById('home').onclick=()=>{history.pushState(null,'',location.pathname+location.search);show()};
+ const B=document.getElementById('big');const setBig=v=>{document.documentElement.classList.toggle('big',v);B.textContent=v?'A−':'A+';try{localStorage.setItem('big',v?'1':'')}catch(e){}};
+ let big=false;try{big=!!localStorage.getItem('big')}catch(e){}setBig(big);B.onclick=()=>setBig(!document.documentElement.classList.contains('big'));
  window.addEventListener('hashchange',show);show();
 });
 </script></body></html>
