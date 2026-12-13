@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Arbre généalogique – famille de l'Imam Abass Thioub</title>
+<title>Arbre généalogique familial</title>
 <style>
 :root{--bg:#f6f1e7;--card:#fffdf8;--ink:#24211c;--mut:#736b5e;--line:#d8cdb8;--acc:#9a4a1c;--acc2:#1f5c4d;--hi:#fbe9cf}
 @media (prefers-color-scheme:dark){:root{--bg:#161512;--card:#201e1a;--ink:#ece7dc;--mut:#a59d8f;--line:#403b31;--acc:#e59a63;--acc2:#7cc5ae;--hi:#3a2c19}}
@@ -37,6 +37,7 @@ em{flex-basis:100%;font-size:.8rem;color:var(--mut);padding-left:1.6em}
 li.path>details>summary,li.path>.leaf{border-color:var(--acc);background:var(--hi)}
 li.star>.leaf,li.star>details>summary{border-width:3px}
 li.q>details>summary,li.q>.leaf{border-style:dashed}
+span.fn{font-size:.75rem;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:0 8px}
 li.with{font-size:.8rem;color:var(--acc2);margin:9px 0 2px}
 .hit>details>summary,.hit>.leaf{outline:3px solid var(--acc2)}
 .notice{font-size:.9rem;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}
@@ -45,9 +46,8 @@ li.with{font-size:.8rem;color:var(--acc2);margin:9px 0 2px}
 <p id="sources"></p>
 <div class="notice"><strong>Cet arbre se construit ensemble.</strong> Vous êtes parent de quelqu'un qui figure ici ? Ajoutez vos proches avec le bouton « + » à côté de son nom. Le responsable vérifie, puis l'ajout apparaît sur cette page.</div>
 <div class="btns"><a class="btn" id="add" href="#">+ Ajouter une personne</a><a class="btn alt" id="fix" href="#">Signaler une erreur</a></div>
-<h2>Lignée directe</h2><p id="lead"></p><ol class="chain" id="chain"></ol>
-<h2>L'arbre complet</h2>
-<p>Touchez un nom pour déplier. « + » ajoute une personne, « ✎ » signale une erreur. Le chiffre est le nombre d'enfants ; un cadre en pointillés indique une information à confirmer.</p>
+<h2>Des premiers ancêtres aux descendants</h2>
+<p>Le chiffre à gauche est la génération. Les personnalités connues ont leur fonction indiquée. Touchez un nom pour déplier. « + » ajoute une personne, « ✎ » signale une erreur. Le chiffre est le nombre d'enfants ; un cadre en pointillés indique une information à confirmer.</p>
 <div class="bar"><input id="q" type="search" placeholder="Chercher un nom…" aria-label="Chercher un nom"><button id="all">Tout déplier</button><button id="none">Tout replier</button><span id="msg"></span></div>
 <div class="tree" id="tree"></div>
 </main><script>
@@ -61,27 +61,15 @@ fetch('data/arbre.json').then(r=>r.json()).then(D=>{
  const spouses={};D.personnes.forEach(p=>{if(p.conjoint_de)(spouses[p.conjoint_de]??=[]).push(p)});
  const co=new Set();D.personnes.forEach(p=>{if(p.parents[1])co.add(p.parents[1])});
  const roots=D.personnes.filter(p=>!p.parents.length&&!p.conjoint_de&&!co.has(p.id));
- const focus=P[D.meta.focus];
- const path=[];for(let c=focus;c;c=P[c.parents[0]])path.unshift(c);
- const onpath=new Set(path.map(p=>p.id));
- document.getElementById('titre').textContent=D.meta.titre;
- document.getElementById('sources').textContent='D\'après : '+D.meta.sources.join(' ; ')+' · '+D.personnes.length+' personnes';
- document.getElementById('add').href=issue('ajout-personne.yml');document.getElementById('fix').href=issue('correction.yml');
- document.getElementById('lead').textContent='De '+path[0].nom+' jusqu\'à '+focus.nom+' : '+path.length+' générations.';
- const rel=(i,n)=>{const d=n-1-i,m=path[i].sexe==='f';if(!d)return focus.note||'';return d===1?(m?'Sa mère':'Son père'):'Son '+'arrière-'.repeat(Math.max(0,d-2))+(m?'grand-mère':'grand-père')};
- document.getElementById('chain').innerHTML=path.map((p,i)=>{
-  const sib=i?(kids[path[i-1].id]||[]).filter(k=>k!==p).map(k=>k.nom):[];
-  const last=i===path.length-1;
-  return `<li class="${last?'me':''}"><i>${i+1}</i><div class="card"><strong>${E(p.nom)}</strong><span class="rel">${E(rel(i,path.length))}</span>${sib.length?'<div class="sib"><small>Frères et sœurs (même parent)</small>'+sib.map(s=>`<span>${E(s)}</span>`).join('')+'</div>':''}</div></li>`}).join('');
  const act=p=>`<span class="act"><a href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}" aria-label="Ajouter une personne liée à ${E(p.nom)}">+</a><a href="${issue('correction.yml',p.nom+' ['+p.id+']')}" aria-label="Corriger ${E(p.nom)}">✎</a></span>`;
  function node(p,g){
   const ks=kids[p.id]||[],sp=spouses[p.id]||[];
-  const cls=(onpath.has(p.id)?'path ':'')+(p===focus?'star ':'')+(p.incertain?'q ':'');
+  const cls=p.incertain?'q ':'';
   const note=[p.note,sp.length?'Conjoint(e) : '+sp.map(s=>s.nom).join(', '):''].filter(Boolean).join(' · ');
-  const lab=`<i class="g">${g}</i><span class="nm">${E(p.nom)}</span>${ks.length?`<b>${ks.length}</b>`:''}${act(p)}${note?`<em>${E(note)}</em>`:''}`;
+  const lab=`<i class="g">${g}</i><span class="nm">${E(p.nom)}</span>${p.fonction?`<span class="fn">${E(p.fonction)}</span>`:''}${ks.length?`<b>${ks.length}</b>`:''}${act(p)}${note?`<em>${E(note)}</em>`:''}`;
   if(!ks.length)return `<li class="${cls}"><div class="leaf">${lab}</div></li>`;
   let inner='',last;for(const k of ks){const w=k.parents[1];if(w!==last){last=w;if(w)inner+=`<li class="with">avec ${E(P[w].nom)}</li>`}inner+=node(k,g+1)}
-  return `<li class="${cls}"><details${onpath.has(p.id)?' open':''}><summary>${lab}</summary><ul>${inner}</ul></details></li>`}
+  return `<li class="${cls}"><details${g<=2?' open':''}><summary>${lab}</summary><ul>${inner}</ul></details></li>`}
  document.getElementById('tree').innerHTML='<ul>'+roots.map(r=>node(r,1)).join('')+'</ul>';
  document.querySelectorAll('.act a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
  const q=document.getElementById('q'),msg=document.getElementById('msg');

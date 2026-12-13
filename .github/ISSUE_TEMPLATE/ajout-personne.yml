@@ -35,6 +35,11 @@ body:
     attributes:
       label: Autre parent ou conjoint(e) (facultatif)
       description: Si c'est un enfant, nom de son autre parent déjà dans l'arbre.
+  - type: input
+    id: fonction
+    attributes:
+      label: Fonction connue (facultatif)
+      description: Seulement pour une personnalité connue (imam, maire, député, chef religieux…). Indiquez la fonction, rien d'autre.
   - type: textarea
     id: remarques
     attributes:

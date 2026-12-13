@@ -10,6 +10,7 @@ for m in re.finditer(r"^### (.+?)\n\n(.*?)(?=\n### |\Z)", body.replace("\r", "")
     v = m.group(2).strip(); f[m.group(1).strip()] = "" if v == "_No response_" else v
 def get(k): return f.get(k, "").strip()
 CIBLE, TYPE, NOM = "Personne déjà dans l'arbre", "La nouvelle personne est", "Nom complet de la nouvelle personne"
+FONC = "Fonction connue (facultatif)"
 AUTRE, SEXE, NOTE, QUI = "Autre parent ou conjoint(e) (facultatif)", "Sexe", "Remarques (facultatif)", "Votre nom et votre lien de parenté"
 path = "data/arbre.json"
 d = json.load(open(path, encoding="utf-8")); P = {p["id"]: p for p in d["personnes"]}
@@ -29,7 +30,7 @@ base, i, k = slug(nom), "", 1
 while base + i in P: k += 1; i = f"-{k}"
 sexe = {"Homme": "m", "Femme": "f"}.get(get(SEXE), "")
 note = " · ".join(x for x in [get(NOTE), f"proposé par {get(QUI)} (#{num})" if get(QUI) else f"proposition #{num}"] if x)[:300]
-p = dict(id=base + i, nom=nom, sexe=sexe, parents=[], note=note, incertain=False)
+p = dict(id=base + i, nom=nom, sexe=sexe, parents=[], fonction=get(FONC), note=note, incertain=False)
 if typ.startswith("Un enfant"):
     p["parents"] = [cible["id"]] + ([find(get(AUTRE))["id"]] if get(AUTRE) else [])
 elif typ.startswith("Un conjoint"):

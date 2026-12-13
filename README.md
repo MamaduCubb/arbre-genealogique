@@ -1,4 +1,4 @@
-# Arbre généalogique – famille de l'Imam Abass Thioub
+# Arbre généalogique familial
 
 Arbre construit à plusieurs : chaque membre de la famille peut proposer d'ajouter ses proches. Les noms viennent de deux documents : « Khétou Béégne – Mbokkak wa Yoff » et « Famille Tafsir Birane Thioub ».
 

@@ -14,6 +14,5 @@ for p in P.values():
     while cur["parents"]:
         if cur["id"] in seen: err.append(f"boucle dans les parents : {p['id']}"); break
         seen.add(cur["id"]); cur = P.get(cur["parents"][0], {"parents": [], "id": ""})
-if d["meta"]["focus"] not in P: err.append("focus inconnu")
 print("\n".join(err) or f"OK : {len(P)} personnes")
 sys.exit(1 if err else 0)
