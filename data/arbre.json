@@ -465,18 +465,19 @@
     "samba-cisse"
    ],
    "fonction": "",
-   "note": "",
-   "incertain": false
+   "note": "Une information reçue nomme la mère de Seydina Issa Laye « Sokhna Aissatou Ciss Laye » : à confirmer",
+   "incertain": true
   },
   {
    "id": "sokhna-oumt-thiaw-laye",
    "nom": "Sokhna Oumt Thiaw Laye",
    "sexe": "",
    "parents": [
-    "astou-laye-cisse"
+    "astou-laye-cisse",
+    "seydina-mandione-laye"
    ],
    "fonction": "",
-   "note": "fille de Seydina Mandione Laye",
+   "note": "",
    "incertain": false
   },
   {
@@ -484,10 +485,11 @@
    "nom": "Seydina Issa Laye",
    "sexe": "",
    "parents": [
-    "astou-laye-cisse"
+    "astou-laye-cisse",
+    "seydina-mandione-laye"
    ],
-   "fonction": "",
-   "note": "fils de Seydina Mandione Laye",
+   "fonction": "3e Khalife général des Layènes (1971-1987)",
+   "note": "Dit Baye Seydi Thiaw Laye · fils aîné de Seydina Mandione Laye · né en 1914. À ne pas confondre avec Seydina Issa Rouhou Laye (1er khalife)",
    "incertain": false
   },
   {
@@ -2920,6 +2922,15 @@
    ],
    "fonction": "Grand Serigne de Dakar (actuel)",
    "note": "",
+   "incertain": false
+  },
+  {
+   "id": "seydina-mandione-laye",
+   "nom": "Seydina Mandione Laye",
+   "sexe": "m",
+   "parents": [],
+   "fonction": "2e Khalife général des Layènes (1949-1971)",
+   "note": "Fils de Seydina Limamou Laye, fondateur de la confrérie layène",
    "incertain": false
   }
  ]
