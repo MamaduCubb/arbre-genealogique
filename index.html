@@ -109,8 +109,7 @@ load.then(D=>{
    ${sp.length?`<p>${p.sexe==='f'?'Mariée':'Marié'} avec : ${sp.map(s=>`<a href="#${s.id}" style="color:var(--acc2)">${E(s.nom)}</a>`).join(', ')}</p>`:''}
    <p>${desc(id)?desc(id)+' descendant'+(desc(id)>1?'s':'')+' au total':'Aucun enfant connu pour le moment'}</p>
    <a class="wa" target="_blank" rel="noopener" href="${WA(num,`Bonjour, pour l'arbre généalogique, concernant ${p.nom}${desc1(p)}, je voudrais ajouter :\n- Nom :\n- Lien (enfant, épouse/époux, père, mère) :\n- Remarques :`)}">💬 Ajouter un proche par WhatsApp</a>
-   <a class="wa err" target="_blank" rel="noopener" href="${WA(num,`Bonjour, il y a une erreur dans l'arbre concernant ${p.nom}${desc1(p)} :\n`)}">✎ Signaler une erreur</a>
-   <a class="gh" href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}">Vous avez un compte GitHub ? Proposez directement ici</a></div>
+   <a class="wa err" target="_blank" rel="noopener" href="${WA(num,`Bonjour, il y a une erreur dans l'arbre concernant ${p.nom}${desc1(p)} :\n`)}">✎ Signaler une erreur</a></div>
   ${ks.length?`<div class="down"><div class="link"></div></div><div class="down" style="align-items:stretch">${groups.map(g=>`<div class="grp"><div class="lbl">${g.o?'Enfants avec '+E(P[g.o].nom):'Enfants'}</div><div class="cards">${g.l.map(card).join('')}</div></div>`).join('')}</div>`:''}
   ${sibs.length?`<h2>Frères et sœurs</h2><div class="cards">${sibs.map(card).join('')}</div>`:''}`}
  function show(){const id=decodeURIComponent(location.hash.slice(1));(P[id]?person(id):home());window.scrollTo(0,0);hide();const cr=document.querySelector('.crumbs');if(cr)cr.scrollLeft=cr.scrollWidth}
