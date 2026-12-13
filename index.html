@@ -86,9 +86,12 @@ load.then(D=>{
  function home(){
   view.innerHTML=`<div class="home"><h1>${E(D.meta.titre)}</h1><p class="sub">${D.personnes.length} personnes · ${maxGen} générations</p>
   <div class="help"><div><b>1</b>Cherchez un nom en haut, ou touchez une famille ci-dessous.</div><div><b>2</b>Touchez un nom pour voir ses parents, son conjoint et ses enfants.</div><div><b>3</b>Il manque quelqu'un ? Touchez le bouton vert pour l'envoyer par WhatsApp.</div></div>
-  <h2>Les premiers ancêtres</h2>
+  <h2>⭐ Les personnalités de la famille</h2><p class="sub">Touchez un nom pour voir sa famille.</p>
+  <div class="cards">${D.personnes.filter(p=>p.fonction).sort((a,b)=>gen(a.id)-gen(b.id)).map(p=>`<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong><span class="chip">${E(p.fonction)}</span><small>génération ${gen(p.id)} ›</small></button>`).join('')}</div>
+  <h2>Les premiers ancêtres</h2><p class="sub">Ces familles ne sont pas encore reliées entre elles dans nos documents.</p>
   <div class="cards">${roots.map(p=>`<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}<small>${desc(p.id)} descendant${desc(p.id)>1?'s':''} ›</small></button>`).join('')}</div>
-  <a class="wa" target="_blank" rel="noopener" href="${WA(num,"Bonjour, pour l'arbre généalogique familial, je voudrais ajouter :\n- Nom :\n- Son père ou sa mère :\n- Remarques :")}">💬 Envoyer une information par WhatsApp</a>
+  <a class="wa" target="_blank" rel="noopener" href="${WA(num,`Bonjour, pour l'arbre généalogique, je connais un lien entre ces familles : ${roots.map(p=>p.nom).join(', ')}.\nLe lien :\n`)}">🔗 Je connais un lien entre ces familles</a>
+  <a class="wa err" target="_blank" rel="noopener" href="${WA(num,"Bonjour, pour l'arbre généalogique familial, je voudrais ajouter :\n- Nom :\n- Son père ou sa mère :\n- Remarques :")}">💬 Envoyer une information par WhatsApp</a>
   <p class="sub" style="margin-top:14px">Sources : « ${D.meta.sources.map(E).join(' » et « ')} »</p></div>`}
  function person(id){
   const p=P[id];const up=p.parents.map(a=>P[a]);
