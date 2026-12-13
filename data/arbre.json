@@ -460,14 +460,14 @@
   },
   {
    "id": "astou-laye-cisse",
-   "nom": "Astou Laye Cisse",
+   "nom": "Sokhna Aissatou Ciss Laye",
    "sexe": "f",
    "parents": [
     "samba-cisse"
    ],
    "fonction": "",
-   "note": "Une information reçue nomme la mère de Seydina Issa Laye « Sokhna Aissatou Ciss Laye » : à confirmer",
-   "incertain": true
+   "note": "Appelée « Astou Laye Cisse » dans le document · épouse de Seydina Mandione Laye",
+   "incertain": false
   },
   {
    "id": "sokhna-oumt-thiaw-laye",
