@@ -1,84 +1,110 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arbre généalogique familial</title>
+<meta name="claude:search" content="Arbre généalogique familial interactif. On touche une personne pour voir ses parents, ses conjoints et ses enfants, on remonte ou on descend de génération en génération, et on peut chercher un nom ou proposer un ajout.">
 <style>
-:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#24211c;--mut:#736b5e;--line:#d8cdb8;--acc:#9a4a1c;--acc2:#1f5c4d;--hi:#fbe9cf}
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#24211c;--mut:#6b6355;--line:#d8cdb8;--acc:#9a4a1c;--acc2:#1f5c4d;--hi:#fbe9cf}
 @media (prefers-color-scheme:dark){:root{--bg:#161512;--card:#201e1a;--ink:#ece7dc;--mut:#a59d8f;--line:#403b31;--acc:#e59a63;--acc2:#7cc5ae;--hi:#3a2c19}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
-main{max-width:760px;margin:auto;padding:20px 14px 60px}
-h1,h2{font-family:Georgia,serif;line-height:1.15;margin:0 0 6px}h1{font-size:2rem;color:var(--acc)}h2{font-size:1.35rem;margin-top:34px}
-p{margin:0 0 12px;color:var(--mut)}a{color:var(--acc2)}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.btn{display:inline-block;padding:9px 14px;border-radius:99px;background:var(--acc);color:var(--bg);text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 system-ui,sans-serif}
+main{max-width:780px;margin:auto;padding:16px 14px 70px}
+h1{font:700 1.7rem/1.15 Georgia,serif;color:var(--acc);margin:0 0 4px}
+h2{font:700 1.05rem Georgia,serif;margin:26px 0 10px;color:var(--ink)}
+.sub{color:var(--mut);font-size:.9rem;margin:0 0 12px}
+button,input{font:inherit;color:inherit}
+.search{position:relative;margin:10px 0 4px}
+.search input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+#res{position:absolute;left:0;right:0;top:100%;z-index:5;margin-top:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px #0003}
+#res button{display:block;width:100%;text-align:left;padding:10px 14px;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer}
+#res button:last-child{border:0}#res small{display:block;color:var(--mut);font-size:.8rem}
+.crumbs{display:flex;flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;gap:2px;align-items:center;margin:14px 0 4px;font-size:.85rem;scrollbar-width:none}.crumbs::-webkit-scrollbar{display:none}
+.crumbs button{background:none;border:0;color:var(--acc2);padding:5px 6px;border-radius:8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.crumbs span.sep{color:var(--mut)}.crumbs b{padding:5px 6px}
+.chip{display:inline-block;font-size:.75rem;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:1px 9px;margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:9px}
+.p{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px;cursor:pointer;min-height:68px;transition:transform .12s,border-color .12s}
+.p:hover,.p:focus-visible{border-color:var(--acc);transform:translateY(-2px);outline:none}
+.p strong{font-weight:650;line-height:1.2}.p small{color:var(--mut);font-size:.8rem;margin-top:auto;padding-top:4px}
+.p.m{border-left:4px solid #3b7ea1}.p.f{border-left:4px solid #b4577f}
+.now{background:var(--hi);border:2px solid var(--acc);border-radius:18px;padding:16px;text-align:center;position:relative;animation:in .25s}
+@keyframes in{from{opacity:.2;transform:translateY(6px)}}
+.now h1{margin:0}.gen{font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.now p{margin:6px 0 0;color:var(--mut);font-size:.9rem}
+.act{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.btn{display:inline-block;padding:9px 14px;border-radius:99px;background:var(--acc);color:var(--bg);text-decoration:none;font-weight:600;font-size:.9rem;border:0}
 .btn.alt{background:none;border:1px solid var(--acc);color:var(--acc)}
-.chain{list-style:none;margin:18px 0 0;padding:0}
-.chain li{display:flex;gap:12px;position:relative;padding-bottom:12px}
-.chain li:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--acc)}
-.chain i{flex:0 0 32px;height:32px;border-radius:50%;border:2px solid var(--acc);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:.85rem}
-.card{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.card strong{display:block;font-family:Georgia,serif;font-size:1.1rem}.rel{color:var(--acc2);font-size:.85rem}
-.sib{margin-top:7px;display:flex;flex-wrap:wrap;gap:5px;align-items:center}.sib small{color:var(--mut);width:100%}
-.sib span{border:1px solid var(--line);border-radius:99px;padding:1px 9px;font-size:.85rem}
-.me i{background:var(--acc);color:var(--bg)}.me .card{background:var(--hi);border:2px solid var(--acc)}.me strong{font-size:1.45rem}
-.bar{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2;display:flex;flex-wrap:wrap;gap:6px}
-.bar input{flex:1 1 100%;font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.bar button{font:inherit;font-size:.85rem;padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.bar #msg{font-size:.85rem;color:var(--mut);align-self:center}
-.tree ul{list-style:none;margin:0 0 0 7px;padding:0 0 0 9px;border-left:1.5px solid var(--line)}.tree>ul{margin:0;padding:0;border:0}
-.tree li{margin:4px 0}.tree li.path>details>ul{border-left-color:var(--acc)}
-summary,.leaf{display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;padding:5px 8px;border-radius:8px;background:var(--card);border:1px solid var(--line);list-style:none}
-summary{cursor:pointer}summary::-webkit-details-marker{display:none}
-summary b{font-size:.75rem;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:0 7px}
-summary b::after{content:" ▸"}details[open]>summary b::after{content:" ▾"}
-.act{margin-left:auto;display:flex;gap:4px;align-items:center}
-.act a{text-decoration:none;min-width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--acc2);font-size:.95rem}
-.g{font-style:normal;font-size:.7rem;color:var(--mut);min-width:1.1em}.nm{font-weight:600}
-em{flex-basis:100%;font-size:.8rem;color:var(--mut);padding-left:1.6em}
-li.path>details>summary,li.path>.leaf{border-color:var(--acc);background:var(--hi)}
-li.star>.leaf,li.star>details>summary{border-width:3px}
-li.q>details>summary,li.q>.leaf{border-style:dashed}
-span.fn{font-size:.75rem;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:0 8px}
-li.with{font-size:.8rem;color:var(--acc2);margin:9px 0 2px}
-.hit>details>summary,.hit>.leaf{outline:3px solid var(--acc2)}
-.notice{font-size:.9rem;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}
+.up,.down{display:flex;flex-direction:column;align-items:center}
+.link{width:2px;height:22px;background:var(--acc);margin:0 auto}
+.lbl{font-size:.8rem;color:var(--mut);margin:2px 0 8px;text-align:center}
+.grp{margin-top:6px}.grp .lbl{text-align:left;color:var(--acc2);font-weight:600}
+.legend{font-size:.8rem;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.empty{color:var(--mut);text-align:center;padding:10px}
+.home .p{min-height:84px}
 </style></head><body><main>
-<h1 id="titre">Arbre généalogique</h1>
-<p id="sources"></p>
-<div class="notice"><strong>Cet arbre se construit ensemble.</strong> Vous êtes parent de quelqu'un qui figure ici ? Ajoutez vos proches avec le bouton « + » à côté de son nom. Le responsable vérifie, puis l'ajout apparaît sur cette page.</div>
-<div class="btns"><a class="btn" id="add" href="#">+ Ajouter une personne</a><a class="btn alt" id="fix" href="#">Signaler une erreur</a></div>
-<h2>Des premiers ancêtres aux descendants</h2>
-<p>Le chiffre à gauche est la génération. Les personnalités connues ont leur fonction indiquée. Touchez un nom pour déplier. « + » ajoute une personne, « ✎ » signale une erreur. Le chiffre est le nombre d'enfants ; un cadre en pointillés indique une information à confirmer.</p>
-<div class="bar"><input id="q" type="search" placeholder="Chercher un nom…" aria-label="Chercher un nom"><button id="all">Tout déplier</button><button id="none">Tout replier</button><span id="msg"></span></div>
-<div class="tree" id="tree"></div>
+<div id="top"></div>
+<div class="search"><input id="q" type="search" placeholder="Chercher un nom…" aria-label="Chercher un nom" autocomplete="off"><div id="res" hidden></div></div>
+<div id="view"></div>
+<div class="legend"><span><i style="background:#3b7ea1"></i>Homme</span><span><i style="background:#b4577f"></i>Femme</span><span>Touchez un nom pour voir sa famille</span></div>
 </main><script>
-const REPO=(()=>{const h=location.hostname;if(h.endsWith('.github.io'))return h.split('.')[0]+'/'+(location.pathname.split('/')[1]||'');return 'A-REMPLACER/arbre-genealogique'})();
-const issue=(tpl,cible)=>`https://github.com/${REPO}/issues/new?template=${tpl}`+(cible?`&cible=${encodeURIComponent(cible)}`:'');
+const REPO=(()=>{const h=location.hostname;if(h.endsWith('.github.io'))return h.split('.')[0]+'/'+(location.pathname.split('/')[1]||'');return 'MamaduCubb/arbre-genealogique'})();
+const issue=(t,c)=>`https://github.com/${REPO}/issues/new?template=${t}`+(c?`&cible=${encodeURIComponent(c)}`:'');
 const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-fetch('data/arbre.json').then(r=>r.json()).then(D=>{
+const load=window.ARBRE?Promise.resolve(window.ARBRE):fetch('data/arbre.json').then(r=>r.json());
+load.then(D=>{
  const P={},kids={};D.personnes.forEach(p=>{P[p.id]=p});
- D.personnes.forEach(p=>{if(p.parents.length){(kids[p.parents[0]]??=[]).push(p)}});
- const spouses={};D.personnes.forEach(p=>{if(p.conjoint_de)(spouses[p.conjoint_de]??=[]).push(p)});
- const co=new Set();D.personnes.forEach(p=>{if(p.parents[1])co.add(p.parents[1])});
- const roots=D.personnes.filter(p=>!p.parents.length&&!p.conjoint_de&&!co.has(p.id));
- const act=p=>`<span class="act"><a href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}" aria-label="Ajouter une personne liée à ${E(p.nom)}">+</a><a href="${issue('correction.yml',p.nom+' ['+p.id+']')}" aria-label="Corriger ${E(p.nom)}">✎</a></span>`;
- function node(p,g){
-  const ks=kids[p.id]||[],sp=spouses[p.id]||[];
-  const cls=p.incertain?'q ':'';
-  const note=[p.note,sp.length?'Conjoint(e) : '+sp.map(s=>s.nom).join(', '):''].filter(Boolean).join(' · ');
-  const lab=`<i class="g">${g}</i><span class="nm">${E(p.nom)}</span>${p.fonction?`<span class="fn">${E(p.fonction)}</span>`:''}${ks.length?`<b>${ks.length}</b>`:''}${act(p)}${note?`<em>${E(note)}</em>`:''}`;
-  if(!ks.length)return `<li class="${cls}"><div class="leaf">${lab}</div></li>`;
-  let inner='',last;for(const k of ks){const w=k.parents[1];if(w!==last){last=w;if(w)inner+=`<li class="with">avec ${E(P[w].nom)}</li>`}inner+=node(k,g+1)}
-  return `<li class="${cls}"><details${g<=2?' open':''}><summary>${lab}</summary><ul>${inner}</ul></details></li>`}
- document.getElementById('tree').innerHTML='<ul>'+roots.map(r=>node(r,1)).join('')+'</ul>';
- document.querySelectorAll('.act a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
- const q=document.getElementById('q'),msg=document.getElementById('msg');
- q.addEventListener('input',()=>{document.querySelectorAll('.hit').forEach(e=>e.classList.remove('hit'));
-  const v=norm(q.value.trim());if(v.length<3){msg.textContent='';return}let c=0;
-  document.querySelectorAll('.tree .nm').forEach(s=>{if(!norm(s.textContent).includes(v))return;const li=s.closest('li');li.classList.add('hit');c++;
-   let d=li.parentElement.closest('details');while(d){d.open=true;d=d.parentElement.closest('details')}});
-  msg.textContent=c+' résultat'+(c>1?'s':'');const h=document.querySelector('.hit');h&&h.scrollIntoView({block:'center'})});
- document.getElementById('all').onclick=()=>document.querySelectorAll('.tree details').forEach(d=>d.open=true);
- document.getElementById('none').onclick=()=>document.querySelectorAll('.tree details').forEach(d=>d.open=false);
+ D.personnes.forEach(p=>p.parents.forEach(a=>(kids[a]??=[]).push(p)));
+ const spouseOf={};D.personnes.forEach(p=>{if(p.conjoint_de){(spouseOf[p.conjoint_de]??=[]).push(p.id);(spouseOf[p.id]??=[]).push(p.conjoint_de)}});
+ D.personnes.forEach(p=>{if(p.parents[1]){(spouseOf[p.parents[0]]??=[]);(spouseOf[p.parents[1]]??=[]);
+  if(!spouseOf[p.parents[0]].includes(p.parents[1]))spouseOf[p.parents[0]].push(p.parents[1]);
+  if(!spouseOf[p.parents[1]].includes(p.parents[0]))spouseOf[p.parents[1]].push(p.parents[0])}});
+ const gm={};const gen=(id,g=new Set())=>{if(gm[id])return gm[id];if(g.has(id))return 1;g.add(id);const p=P[id];let v;
+  if(p.parents.length)v=1+gen(p.parents[0],g);else if(p.conjoint_de)v=gen(p.conjoint_de,g);
+  else{const k=(kids[id]||[])[0];v=k?Math.max(1,gen(k.id,g)-1):1}return gm[id]=v};
+ const dm={};const desc=(id,g=new Set())=>{if(dm[id]!=null)return dm[id];if(g.has(id))return 0;g.add(id);
+  return dm[id]=(kids[id]||[]).reduce((s,k)=>s+1+desc(k.id,g),0)};
+ const isRoot=p=>!p.parents.length&&!p.conjoint_de&&!D.personnes.some(k=>k.parents[1]===p.id);
+ const roots=D.personnes.filter(isRoot);
+ const maxGen=Math.max(...D.personnes.map(p=>gen(p.id)));
+ const cls=p=>'p '+(p.sexe||'');
+ const card=p=>{const n=(kids[p.id]||[]).length;
+  return `<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}<small>${n?n+(n>1?' enfants':' enfant')+' ›':'aucun enfant connu'}</small></button>`};
+ const view=document.getElementById('view');
+ function home(){
+  view.innerHTML=`<div class="home"><h1>${E(D.meta.titre)}</h1><p class="sub">${D.personnes.length} personnes · ${maxGen} générations · d'après « ${D.meta.sources.map(E).join(' » et « ')} »</p>
+  <div class="act" style="justify-content:flex-start"><a class="btn" href="${issue('ajout-personne.yml')}">+ Ajouter une personne</a><a class="btn alt" href="${issue('correction.yml')}">Signaler une erreur</a></div>
+  <h2>Pour commencer : les premiers ancêtres</h2><p class="sub">Choisissez une famille, puis descendez de génération en génération.</p>
+  <div class="cards">${roots.map(p=>`<button class="${cls(p)}" data-go="${p.id}"><strong>${E(p.nom)}</strong>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}<small>${desc(p.id)} descendant${desc(p.id)>1?'s':''} ›</small></button>`).join('')}</div></div>`}
+ function person(id){
+  const p=P[id];const up=p.parents.map(a=>P[a]);
+  const sp=[...new Set(spouseOf[id]||[])].map(a=>P[a]);
+  const chain=[];{let c=p;const seen=new Set();let anchor=p;
+   if(!p.parents.length){const s=P[p.conjoint_de]||(kids[p.id]||[]).map(k=>P[k.parents[0]]).find(Boolean);if(s&&s.id!==p.id)anchor=s}
+   for(let c=anchor;c&&!seen.has(c.id);c=P[c.parents[0]]){seen.add(c.id);chain.unshift(c)}
+   if(anchor!==p)chain.push(p)}
+  const crumbs=chain.slice(0,-1).map(c=>`<button data-go="${c.id}">${E(c.nom)}</button><span class="sep">›</span>`).join('');
+  const ks=kids[id]||[];const groups=[];
+  ks.forEach(k=>{const o=k.parents.find(a=>a!==id)||'';let g=groups.find(x=>x.o===o);if(!g)groups.push(g={o,l:[]});g.l.push(k)});
+  const sibs=(p.parents.length?(kids[p.parents[0]]||[]):[]).filter(s=>s.id!==id);
+  const nm=encodeURIComponent(p.nom+' ['+p.id+']');
+  view.innerHTML=`<p class="crumbs"><button data-go="">Accueil</button><span class="sep">›</span>${crumbs}<b>${E(p.nom)}</b></p>
+  ${up.length?`<div class="up"><div class="lbl">${up.length>1?'Ses parents':(up[0].sexe==='f'?'Sa mère':up[0].sexe==='m'?'Son père':'Son parent')}</div><div class="cards">${up.map(card).join('')}</div><div class="link"></div></div>`:''}
+  <div class="now"><div class="gen">Génération ${gen(id)}</div><h1>${E(p.nom)}</h1>${p.fonction?`<span class="chip">${E(p.fonction)}</span>`:''}
+   ${p.note?`<p>${E(p.note)}</p>`:''}${p.incertain?'<p>⚠ Information à confirmer avec les anciens</p>':''}
+   ${sp.length?`<p>${p.sexe==='f'?'Mariée':'Marié'} avec : ${sp.map(s=>`<a href="#${s.id}" style="color:var(--acc2)">${E(s.nom)}</a>`).join(', ')}</p>`:''}
+   <p>${desc(id)?desc(id)+' descendant'+(desc(id)>1?'s':'')+' au total':'Aucun enfant connu pour le moment'}</p>
+   <div class="act"><a class="btn" href="${issue('ajout-personne.yml',p.nom+' ['+p.id+']')}">+ Ajouter un proche</a><a class="btn alt" href="${issue('correction.yml',p.nom+' ['+p.id+']')}">Corriger</a></div></div>
+  ${ks.length?`<div class="down"><div class="link"></div></div><div class="down" style="align-items:stretch">${groups.map(g=>`<div class="grp"><div class="lbl">${g.o?'Enfants avec '+E(P[g.o].nom):'Enfants'}</div><div class="cards">${g.l.map(card).join('')}</div></div>`).join('')}</div>`:''}
+  ${sibs.length?`<h2>Frères et sœurs <small style="font-weight:400;color:var(--mut)">(même ${P[p.parents[0]].sexe==='f'?'mère':'parent'})</small></h2><div class="cards">${sibs.map(card).join('')}</div>`:''}`}
+ function show(){const id=decodeURIComponent(location.hash.slice(1));(P[id]?person(id):home());window.scrollTo(0,0);hide();const cr=document.querySelector('.crumbs');if(cr)cr.scrollLeft=cr.scrollWidth}
+ const q=document.getElementById('q'),res=document.getElementById('res');
+ function hide(){res.hidden=true;q.value=''}
+ q.addEventListener('input',()=>{const v=norm(q.value.trim());if(v.length<2){res.hidden=true;return}
+  const h=D.personnes.filter(p=>norm(p.nom).includes(v)).slice(0,8);
+  res.innerHTML=h.map(p=>{const par=p.parents[0]?P[p.parents[0]].nom:(p.conjoint_de?'conjoint(e) de '+P[p.conjoint_de].nom:'');return `<button data-go="${p.id}">${E(p.nom)}<small>génération ${gen(p.id)}${par?' · enfant de '+E(par.replace(/^conjoint\(e\) de /,'')):''}${p.fonction?' · '+E(p.fonction):''}</small></button>`}).join('')||'<div class="empty">Aucun nom trouvé</div>';res.hidden=false});
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){location.hash=b.dataset.go;if(!b.dataset.go)history.replaceState(null,'',location.pathname+location.search);show();return}
+  if(!e.target.closest('.search'))res.hidden=true});
+ window.addEventListener('hashchange',show);show();
 });
 </script></body></html>
